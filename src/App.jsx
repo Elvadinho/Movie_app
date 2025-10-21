@@ -29,7 +29,7 @@ const App = () => {
   const [selectedMovie, setSelectedMovie] = useState(null);
 
   // Debounce the search term to prevent making too many API requests
-  // by waiting for the user to stop typing for 500ms
+  // by waiting for the user to stop typing for 0.5s
   useDebounce(() => setDebouncedSearchTerm(searchTerm), 500, [searchTerm]);
 
   const fetchMovies = async (query = "") => {
